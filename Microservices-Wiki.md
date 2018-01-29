@@ -3,7 +3,7 @@
    * [Neal Ford - Building Microservice Architectures](https://www.youtube.com/watch?v=pjN7CaGPFB4)
    * [Principles Of Microservices by Sam Newman](https://www.amazon.com/Designing-Data-Intensive-Applications-Reliable-
      Maintainable/dp/1449373321)
-   * 
+   
 
 # Resiliency in Microservices
 
