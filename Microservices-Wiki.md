@@ -4,4 +4,4 @@
 
 
 # Security in Microservices
-   1. [Security and Microservices by Sam Newman] (https://www.youtube.com/watch?v=ZXGaC3GR3zU)
+   1. [Security and Microservices by Sam Newman](https://www.youtube.com/watch?v=ZXGaC3GR3zU)
