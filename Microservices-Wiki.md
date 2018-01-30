@@ -14,7 +14,7 @@
 * [GOTO 2016 • Microservices at Netflix Scale: Principles, Tradeoffs & Lessons Learned • R. Meshenberg](https://www.youtube.com/watch?v=57UK46qfBLY)
 
 ## Microservices on Cloud
-* Deploying Microservices on AWS cloud[An Overview of Designing Microservices - March 2017 AWS Online Tech Talks](https://www.youtube.com/watch?v=Ijs55IA8DIk)
+* Deploying Microservices on AWS cloud - [An Overview of Designing Microservices - March 2017 AWS Online Tech Talks](https://www.youtube.com/watch?v=Ijs55IA8DIk)
 
 ## Testing Microservice
 
