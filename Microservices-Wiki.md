@@ -2,6 +2,7 @@
    * [Microservices: What's Missing? by Adrian Cockcroft](https://www.youtube.com/watch?v=p848Dr3EtQg)
    * [Neal Ford - Building Microservice Architectures](https://www.youtube.com/watch?v=pjN7CaGPFB4)
    * [Principles Of Microservices by Sam Newman](https://www.youtube.com/watch?v=PFQnNFe27kU)
+   * [Mastering Chaos - A Netflix Guide to Microservices](https://www.youtube.com/watch?v=CZ3wIuvmHeM)
    
 
 ## Resiliency in Microservices
